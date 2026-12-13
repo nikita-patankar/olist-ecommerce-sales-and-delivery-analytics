@@ -34,9 +34,12 @@ Customer distribution by state
 
 Dashboard File
 Download Olist Power BI Dashboard (.pbix)
+
 Dataset
 Brazilian Olist E-Commerce Public Dataset.
+
 Project Status
 Dashboard development and documentation in progress.
+
 Author
 Nikita Patankar
