@@ -32,14 +32,20 @@ Customer distribution by state
 
 
 
-Dashboard File
+Dashboard File : 
 Download Olist Power BI Dashboard (.pbix)
 
-Dataset
+## Dashboard Preview
+
+### Overview & Performance
+![Overview Dashboard](Dashboard_Screenshots/Overview.png)
+
+### Customer & Delivery Insights
+![Delivery Insights Dashboard](Dashboard_Screenshots/Delivery_Insights.png)
+
+Dataset : 
 Brazilian Olist E-Commerce Public Dataset.
 
-Project Status
-Dashboard development and documentation in progress.
 
-Author
+Author : 
 Nikita Patankar
